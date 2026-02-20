@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill and Business Advisor PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Skill & Business Advisor <span>PRO</span></div>
+    <nav>
+      <% if (user) { %>
+        <a class="btn" href="/app/dashboard">Dashboard</a>
+      <% } else { %>
+        <a class="btn ghost" href="/login">Login</a>
+        <a class="btn" href="/signup">Signup</a>
+      <% } %>
+    </nav>
+  </header>
+  <main class="landing">
+    <section class="hero card">
+      <h1>Your Personal AI Skill and Business Execution System</h1>
+      <p>Get roadmap, track progress, and start earning based on your skills and country.</p>
+      <div class="actions">
+        <a class="btn" href="/signup">Start Free</a>
+        <a class="btn ghost" href="/login">Sign In</a>
+      </div>
+    </section>
+    <section class="grid-4">
+      <article class="card"><h3>Execution-Focused Roadmaps</h3><p>Daily and weekly plans tailored to your goals, market, and skill level.</p></article>
+      <article class="card"><h3>Income Readiness Tracking</h3><p>Live percentage, task completion, and readiness score from your execution.</p></article>
+      <article class="card"><h3>Country-Aware Opportunities</h3><p>Freelance, job, project, and business opportunities adjusted to your context.</p></article>
+      <article class="card"><h3>Growth OS Dashboard</h3><p>A premium workspace to move from confusion to earning.</p></article>
+    </section>
+    <section class="card"><h2>How it Works</h2><p>1) Set profile and goals. 2) Generate AI roadmap. 3) Execute daily tasks. 4) Track readiness and unlock opportunities.</p></section>
+    <section class="grid-2">
+      <article class="card"><h2>Testimonials</h2><p>Coming soon — real user success stories and earnings proof.</p></article>
+      <article class="card"><h2>Pricing</h2><p>Free Plan available. Pro Plan with advanced analytics and opportunity intelligence coming soon.</p></article>
+    </section>
+  </main>
+</body>
+</html>
